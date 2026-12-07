@@ -8,9 +8,9 @@ I'm also working on personal projects with the objective of achieving more knowl
 
 ### How to reach me:
 
-LinkedIn: [www.linkedin.com/in/pedroh-scunha](www.linkedin.com/in/pedroh-scunha)
+LinkedIn: [https://www.linkedin.com/in/pedroh-scunha](https://www.linkedin.com/in/pedroh-scunha)
 
-Email: [pedroh.scunha07@outlook.com](pedroh.scunha07@outlook.com)
+Email: [pedroh.scunha07@outlook.com](mailto:pedroh.scunha07@outlook.com)
 
 <!--
 **pedrohcunha07/pedrohcunha07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
