@@ -1,7 +1,7 @@
 ## Pedro Henrique Silva da Cunha
 ## Systems Analysis and Development student focused on learning, building projects and improving my skills in technology.
 
-I’m currently learning Python and MySQL
+I’m currently learning Python for Back-End Development
 
 I'm also working on personal projects with the objective of achieving more knowledge on back-end programming and logic. You can check the project on the repo: 
 `Spaceship-ParkingLot`: [github.com/pedrohcunha07/spaceship_parking_station](https://github.com/pedrohcunha07/spaceship_parking_station)
